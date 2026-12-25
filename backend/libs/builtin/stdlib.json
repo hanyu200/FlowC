@@ -1,0 +1,71 @@
+{
+    "name":  "stdlib.h",
+    "label":  "stdlib.h",
+    "header":  "stdlib.h",
+    "builtin":  true,
+    "functions":  [
+                      {
+                          "variadic":  false,
+                          "params":  "unsigned long size",
+                          "name":  "malloc",
+                          "builtin":  "malloc",
+                          "ret":  "void *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "unsigned long n,unsigned long size",
+                          "name":  "calloc",
+                          "builtin":  "calloc",
+                          "ret":  "void *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "void *p,unsigned long size",
+                          "name":  "realloc",
+                          "builtin":  "realloc",
+                          "ret":  "void *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "void *p",
+                          "name":  "free",
+                          "builtin":  "free",
+                          "ret":  "void"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int x",
+                          "name":  "abs",
+                          "builtin":  "abs",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "",
+                          "name":  "rand",
+                          "builtin":  "rand",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "unsigned int seed",
+                          "name":  "srand",
+                          "builtin":  "srand",
+                          "ret":  "void"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int code",
+                          "name":  "exit",
+                          "builtin":  "exit",
+                          "ret":  "void"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "const char *s",
+                          "name":  "atoi",
+                          "builtin":  "atoi",
+                          "ret":  "int"
+                      }
+                  ]
+}

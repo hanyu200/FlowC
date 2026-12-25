@@ -1,0 +1,9 @@
+flowc
+flowc.exe
+*.o
+frontend/node_modules/
+frontend/dist/
+backend/*.out
+*.log
+/tmp/
+.DS_Store

@@ -1,0 +1,57 @@
+{
+    "name":  "stdio.h",
+    "label":  "stdio.h",
+    "header":  "stdio.h",
+    "builtin":  true,
+    "functions":  [
+                      {
+                          "variadic":  true,
+                          "params":  "const char *fmt,...",
+                          "name":  "printf",
+                          "builtin":  "printf",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "const char *s",
+                          "name":  "puts",
+                          "builtin":  "puts",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int c",
+                          "name":  "putchar",
+                          "builtin":  "putchar",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  true,
+                          "params":  "const char *fmt,...",
+                          "name":  "scanf",
+                          "builtin":  "scanf",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "void",
+                          "name":  "getchar",
+                          "builtin":  "getchar",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  true,
+                          "params":  "char *buf,const char *fmt,...",
+                          "name":  "sprintf",
+                          "builtin":  "sprintf",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  true,
+                          "params":  "char *buf,unsigned long n,const char *fmt,...",
+                          "name":  "snprintf",
+                          "builtin":  "snprintf",
+                          "ret":  "int"
+                      }
+                  ]
+}

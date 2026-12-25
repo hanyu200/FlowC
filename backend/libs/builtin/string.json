@@ -1,0 +1,71 @@
+{
+    "name":  "string.h",
+    "label":  "string.h",
+    "header":  "string.h",
+    "builtin":  true,
+    "functions":  [
+                      {
+                          "variadic":  false,
+                          "params":  "const char *s",
+                          "name":  "strlen",
+                          "builtin":  "strlen",
+                          "ret":  "unsigned long"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "const char *a,const char *b",
+                          "name":  "strcmp",
+                          "builtin":  "strcmp",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "const char *a,const char *b,unsigned long n",
+                          "name":  "strncmp",
+                          "builtin":  "strncmp",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "char *dst,const char *src",
+                          "name":  "strcpy",
+                          "builtin":  "strcpy",
+                          "ret":  "char *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "char *dst,const char *src,unsigned long n",
+                          "name":  "strncpy",
+                          "builtin":  "strncpy",
+                          "ret":  "char *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "char *dst,const char *src",
+                          "name":  "strcat",
+                          "builtin":  "strcat",
+                          "ret":  "char *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "const char *s,int c",
+                          "name":  "strchr",
+                          "builtin":  "strchr",
+                          "ret":  "char *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "void *p,int c,unsigned long n",
+                          "name":  "memset",
+                          "builtin":  "memset",
+                          "ret":  "void *"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "void *dst,const void *src,unsigned long n",
+                          "name":  "memcpy",
+                          "builtin":  "memcpy",
+                          "ret":  "void *"
+                      }
+                  ]
+}

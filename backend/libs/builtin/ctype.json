@@ -1,0 +1,43 @@
+{
+    "name":  "ctype.h",
+    "label":  "ctype.h",
+    "header":  "ctype.h",
+    "builtin":  true,
+    "functions":  [
+                      {
+                          "variadic":  false,
+                          "params":  "int c",
+                          "name":  "isdigit",
+                          "builtin":  "isdigit",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int c",
+                          "name":  "isalpha",
+                          "builtin":  "isalpha",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int c",
+                          "name":  "isspace",
+                          "builtin":  "isspace",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int c",
+                          "name":  "toupper",
+                          "builtin":  "toupper",
+                          "ret":  "int"
+                      },
+                      {
+                          "variadic":  false,
+                          "params":  "int c",
+                          "name":  "tolower",
+                          "builtin":  "tolower",
+                          "ret":  "int"
+                      }
+                  ]
+}
